@@ -1,0 +1,22 @@
+{
+  "name": "message-generator",
+  "version": "1.0.0",
+  "description": "Lightweight Express backend that dynamically simulates one million chat messages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "chat",
+    "infinite-scroll",
+    "virtualization"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ws": "^8.21.0"
+  }
+}
